@@ -1,0 +1,6 @@
+# Core MILP optimization engine & interactive HTML simulator
+numpy>=1.26.0
+
+# Optional: only needed to regenerate deck/zomato-fleet-optimization-deck.{pptx,pdf}
+# pillow>=10.0.0
+# reportlab>=4.0.0
