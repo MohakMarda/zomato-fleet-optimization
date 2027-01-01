@@ -150,5 +150,3 @@ zomato-fleet-optimization/
 ```
 
 ---
-
-**Built by Mohak Narayan Marda** — Marketplace Supply, Operations Research & Applied Product Strategy.
